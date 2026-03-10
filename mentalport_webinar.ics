@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//mentalport//Webinar//DE
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Berlin:20260408T100000
+DTEND;TZID=Europe/Berlin:20260408T103000
+DTSTAMP:20260310T000000Z
+ORGANIZER;CN=Tim Kleber:mailto:tim@mentalport.de
+SUMMARY:Analyse-Workshop: Psychische Belastung als Organisationsrisiko steuern
+DESCRIPTION:30 Minuten. Live. Ohne Folienvortrag.\n\nWie Organisationen psychosoziale Risiken sichtbar machen – bevor sie eskalieren.\n\nZugangslink: https://meet.google.com/nid-anmn-ppa\n\nBei Fragen: tim@mentalport.de
+LOCATION:https://meet.google.com/nid-anmn-ppa
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Webinar startet in 1 Stunde
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung: Webinar morgen um 10:00 Uhr
+END:VALARM
+END:VEVENT
+END:VCALENDAR
